@@ -1,0 +1,205 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f0f17;
+  color: #e8e8f0;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: rgba(10,10,20,0.95);
+  border-bottom: 0.5px solid rgba(255,255,255,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo { font-size: 1.3rem; font-weight: 700; color: #7c6af7; }
+.tagline { color: #666; font-size: 0.85rem; }
+
+/* SECTIONS */
+section { padding: 2rem; max-width: 1100px; margin: 0 auto; }
+
+/* FORM */
+.form-section h2,
+.table-section h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #9d8fff;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  background: rgba(255,255,255,0.05);
+  border: 0.5px solid rgba(255,255,255,0.15);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  color: #e8e8f0;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.form-grid textarea {
+  resize: none;
+  height: 80px;
+}
+
+.form-grid button {
+  background: #7c6af7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.form-grid button:hover { background: #6356d4; }
+
+/* FILTER */
+.filter-section {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-top: 0;
+}
+.filter-section input,
+.filter-section select {
+  background: rgba(255,255,255,0.05);
+  border: 0.5px solid rgba(255,255,255,0.15);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  color: #e8e8f0;
+  font-size: 0.9rem;
+  flex: 1;
+  min-width: 200px;
+}
+
+/* STATS */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  padding-top: 0;
+}
+.stat-card {
+  background: rgba(124,106,247,0.08);
+  border: 1px solid rgba(124,106,247,0.2);
+  border-radius: 12px;
+  padding: 1.2rem;
+  text-align: center;
+}
+.stat-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #7c6af7;
+}
+.stat-label {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.3rem;
+}
+
+/* TABLE */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 0.5px solid rgba(255,255,255,0.1);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+thead {
+  background: rgba(124,106,247,0.15);
+}
+thead th {
+  padding: 0.9rem 1rem;
+  text-align: left;
+  color: #9d8fff;
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+tbody tr {
+  border-top: 0.5px solid rgba(255,255,255,0.07);
+  transition: background 0.2s;
+}
+tbody tr:hover { background: rgba(255,255,255,0.03); }
+tbody td { padding: 0.9rem 1rem; color: #ccc; }
+
+/* STATUS BADGES */
+.badge {
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.badge-new {
+  background: rgba(234,179,8,0.15);
+  color: #eab308;
+}
+.badge-contacted {
+  background: rgba(59,130,246,0.15);
+  color: #60a5fa;
+}
+.badge-converted {
+  background: rgba(34,197,94,0.15);
+  color: #4ade80;
+}
+
+/* ACTION BUTTONS */
+.btn-edit {
+  background: rgba(59,130,246,0.15);
+  color: #60a5fa;
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin-right: 0.4rem;
+}
+.btn-delete {
+  background: rgba(239,68,68,0.15);
+  color: #f87171;
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+/* SELECT IN TABLE */
+.status-select {
+  background: transparent;
+  border: 0.5px solid rgba(255,255,255,0.15);
+  border-radius: 6px;
+  color: #e8e8f0;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: #444;
+  font-size: 0.8rem;
+  border-top: 0.5px solid rgba(255,255,255,0.07);
+}

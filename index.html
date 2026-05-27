@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini CRM System</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">📋 Mini CRM</div>
+    <span class="tagline">Client Lead Manager</span>
+  </nav>
+
+  <!-- ADD LEAD FORM -->
+  <section class="form-section">
+    <h2>Add New Lead</h2>
+    <div class="form-grid">
+      <input type="text" id="leadName" placeholder="Client Name" />
+      <input type="email" id="leadEmail" placeholder="Email Address" />
+      <input type="text" id="leadSource" placeholder="Source (e.g. Website, Referral)" />
+      <select id="leadStatus">
+        <option value="New">🟡 New</option>
+        <option value="Contacted">🔵 Contacted</option>
+        <option value="Converted">🟢 Converted</option>
+      </select>
+      <textarea id="leadNotes" placeholder="Notes..."></textarea>
+      <button onclick="addLead()">+ Add Lead</button>
+    </div>
+  </section>
+
+  <!-- SEARCH & FILTER -->
+  <section class="filter-section">
+    <input type="text" id="searchInput" placeholder="🔍 Search by name or email..." oninput="renderLeads()"/>
+    <select id="filterStatus" onchange="renderLeads()">
+      <option value="All">All Status</option>
+      <option value="New">🟡 New</option>
+      <option value="Contacted">🔵 Contacted</option>
+      <option value="Converted">🟢 Converted</option>
+    </select>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="stat-card">
+      <div class="stat-number" id="totalCount">0</div>
+      <div class="stat-label">Total Leads</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number" id="newCount">0</div>
+      <div class="stat-label">New</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number" id="contactedCount">0</div>
+      <div class="stat-label">Contacted</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number" id="convertedCount">0</div>
+      <div
